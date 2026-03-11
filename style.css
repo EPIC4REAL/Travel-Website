@@ -1,0 +1,498 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: floralwhite;
+    padding-top:0;
+}
+
+.container1 marquee{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.container1{
+    height: 35px;
+    width: 100%;
+    padding: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    animation-name: movingtext;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes movingtext{
+    0%{
+        background-color: darkturquoise;
+        color:black;
+    }
+    30%{
+        background-color: yellowgreen;
+        color:black;
+    }
+    65%{
+        background-color: yellow;
+        color:black;
+    }
+    85%{
+        background-color: orange;
+        color:black;
+    }
+    100%{
+        background-color: darkturquoise;
+        color:black;
+    }
+}
+
+.container2 a{
+    text-decoration: none;
+}
+
+.container2{
+    padding: 12px 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.top-contact{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.contact-items,
+.social-items{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.contact-items a{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.for input,
+.for select{
+    width:100%;
+}
+
+.navbar{
+    z-index: 1000;
+}
+
+.navbar-brand span{
+    font-family: monospace;
+    font-size: 30px;
+}
+
+.navbar .nav-link{
+    font-weight: 600;
+    letter-spacing: 0.4px;
+}
+
+.for{
+    margin: auto;
+}
+
+.container2 .font{
+    padding-left: 0;
+}
+
+nav .collapse{
+    padding-left: 0;
+}
+
+.map iframe{
+    width: 100%;
+    height: 400px;
+    margin-left: 0;
+}
+
+nav .container .nav-link:hover{
+    color: orange;
+}
+
+
+nav .container button{
+    font-family: serif;
+    color: white;
+    background-color: orange;
+}
+
+
+nav .container button:hover{
+    background-color: blue;
+    color: white;
+}
+
+#carouselExampleCaptions img{
+    height: 75vh;
+    object-fit: cover;
+}
+
+#carouselExampleCaptions h5{
+    font-size: 35px;
+    padding-bottom: 10px;
+    text-shadow: 0px 0px 15px black;
+}
+
+#carouselExampleCaptions p{
+    font-size: 20px;
+    padding-bottom: 10px;
+    text-shadow: 0px 0px 10px black;
+}
+
+
+.for .card .card-body select{
+    border-radius: 100px;
+
+}
+
+
+.for .card .card-header{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.for .card .card-body input[type=date]{
+    border-radius: 100px;
+    padding: 10px;
+    width: 100%;
+}
+
+.for .card .card-body .booking-row{
+    row-gap: 8px;
+}
+
+.for .card .card-body .form-label{
+    font-weight: 600;
+}
+
+.for .card .card-body #butt{
+    background-color: orange;
+    border-radius: 100px;
+    padding: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#butt{
+    width:100%;
+}
+
+.for .card .card-body #butt:hover{
+    background-color: blue;
+    color: white;
+}
+
+.img{
+    background-image: url("images/log.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 800px;
+    padding: 48px 12px;
+}
+
+.best h1{
+    padding: 80px 8vw 36px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.best h1 button{
+    text-align:center;
+    border-radius: 100px;
+    padding: 15px;
+    font-family: serif;
+    color: white;
+    font-weight: bold;
+    background-color: orange;
+}
+
+.best button{
+    margin-top: 0;
+}
+
+.servicebg{
+    background-color: white;
+    padding: 20px 0 30px;
+}
+
+.servicebg h1{
+    text-align: center;
+}
+
+.servicebg .service .card{
+    background-color: whitesmoke;
+    height: 100%;
+}
+
+.servicebg .service .card span{
+    padding: 36px 0 0 28px;
+}
+
+.servicebg .service .card h5{
+    padding: 10px 0 0 10px;
+}
+
+.servicebg .service .card p{
+    padding: 20px 16px 28px;
+    color: gray;
+}
+
+.servicebg .service .card:hover{
+    box-shadow: 0px 0px 10px black;
+    transition: .5s;
+    background-color: white;
+}
+
+
+footer .col .sl{
+    padding: 20px 0px 0px 0px;
+}
+
+.tour-wrapper .card img{
+    height: 240px;
+    object-fit: cover;
+}
+
+.footer-social{
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 10px;
+}
+
+footer a{
+    text-decoration: none;
+}
+
+html, body{
+    overflow-x: hidden;
+}
+
+@media (max-width:1200px){
+#carouselExampleCaptions img{
+    height: 65vh;
+}
+
+#carouselExampleCaptions h5{
+    font-size: 30px;
+}
+
+#carouselExampleCaptions p{
+    font-size: 18px;
+}
+
+.best h1{
+    padding-top: 64px;
+}
+}
+
+@media (max-width:992px){
+.container2{
+    text-align: center;
+}
+
+.top-contact{
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-items,
+.social-items{
+    justify-content: center;
+}
+
+.contact-items a{
+    font-size: 14px;
+}
+
+.navbar .nav-link{
+    font-size: 1rem !important;
+}
+
+#carouselExampleCaptions img{
+    height: 58vh;
+}
+
+.carousel-caption{
+    padding-bottom: 1.2rem;
+}
+
+.carousel-caption h5{
+    font-size: 24px;
+}
+
+.carousel-caption p{
+    font-size: 15px;
+}
+
+.img{
+    min-height: auto;
+    padding: 28px 12px;
+}
+
+.for{
+    width: min(100%, 620px);
+}
+
+.for .card .card-body{
+    padding: 20px 16px;
+}
+
+.best h1{
+    padding: 48px 6vw 28px;
+}
+
+.best h1 button{
+    width: 100%;
+}
+
+.servicebg .service .card span{
+    padding-left: 20px;
+}
+
+.servicebg .service .card p{
+    padding-bottom: 20px;
+}
+}
+
+@media (max-width:768px){
+.navbar{
+    padding: 10px 0;
+}
+
+.navbar-brand span{
+    font-size: 24px;
+}
+
+.navbar .navbar-toggler{
+    padding: 6px 10px;
+}
+
+.navbar .navbar-collapse{
+    margin-top: 12px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 10px 12px;
+}
+
+.navbar .navbar-nav{
+    gap: 4px;
+}
+
+.navbar .nav-link{
+    font-size: 1rem !important;
+    padding: 10px 12px;
+    border-radius: 8px;
+}
+
+.navbar .nav-link:hover{
+    background-color: #fff5df;
+}
+
+.navbar .dropdown-menu{
+    border: 0;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .btn{
+    width: 100%;
+    margin-top: 10px;
+    margin-left: 0 !important;
+    font-size: 0.95rem;
+    padding: 12px 16px !important;
+}
+
+#carouselExampleCaptions img{
+    height: 50vh;
+}
+
+.carousel-caption h5{
+    font-size: 18px;
+}
+
+.carousel-caption p{
+    display: none;
+}
+
+.carousel-caption{
+    bottom: 6px;
+}
+
+.best h1{
+    padding: 40px 16px 20px;
+}
+
+.best h1 button{
+    font-size: 1rem !important;
+}
+
+.map iframe{
+    height: 320px;
+}
+
+footer h3{
+    font-size: 1.2rem;
+}
+}
+
+@media (max-width:576px){
+.container1{
+    height: auto;
+    padding: 6px 0;
+}
+
+.container1 marquee{
+    font-size: 1rem !important;
+}
+
+.contact-items a{
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+}
+
+.navbar-brand span{
+    font-size: 20px;
+}
+
+.for .card{
+    margin-top: 0 !important;
+}
+
+.for .card .card-body{
+    padding: 14px 10px;
+}
+
+.for .card .card-body .ps-3,
+.for .card .card-body .form-label{
+    padding-left: 0 !important;
+}
+
+.for .card .card-body .row{
+    row-gap: 10px;
+}
+
+.map .h2{
+    font-size: 1.3rem;
+}
+
+.footer-social{
+    gap: 12px;
+}
+
+}
